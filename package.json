@@ -1,0 +1,28 @@
+{
+  "name": "cse-341webservices-project1",
+  "version": "1.0.0",
+  "description": "information about contacts",
+  "homepage": "https://github.com/nilberth-escobar/cse-341WebServices-project1#readme",
+  "bugs": {
+    "url": "https://github.com/nilberth-escobar/cse-341WebServices-project1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nilberth-escobar/cse-341WebServices-project1.git"
+  },
+  "license": "ISC",
+  "author": "Nilberth Escobar",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongodb": "^7.2.0",
+    "swagger-autogen": "^2.23.7",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
